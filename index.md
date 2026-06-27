@@ -3,7 +3,7 @@
 layout: home
 
 hero:
-  name: "我的AI文档"
+  name: "我的SKILL仓库"
   text: "A VitePress Site"
   tagline: My great project tagline
   actions:
@@ -13,6 +13,9 @@ hero:
     - theme: alt
       text: API Examples
       link: /api-examples
+    - theme: brand
+      text: 📥 下载资源
+      link: /downloads/
 
 features:
   - title: Feature A
